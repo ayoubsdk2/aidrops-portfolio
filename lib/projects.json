@@ -26,17 +26,17 @@
     "glyph": "VL"
   },
   {
-    "id": "propertyhub",
-    "name": "PropertyHub",
-    "category": "Real Estate",
+    "id": "aurelia-estates",
+    "name": "AURELIA ESTATES",
+    "category": "3D Luxury Real Estate",
     "group": "Services & Real Estate",
-    "description": "A focused property discovery experience that helps buyers narrow their search by price, area and listing details.",
-    "stack": ["React", "Supabase"],
-    "features": "Property search · Filters · Listing details",
-    "url": "https://propertyhuboff.lovable.app/",
-    "color": "#28372b",
-    "accent": "#c7d6ad",
-    "glyph": "PH"
+    "description": "An interactive 3D architectural real estate experience featuring a rotatable Three.js modernist residence with day/night lighting modes, spatial hotspots, property filtering, and an ROI mortgage calculator.",
+    "stack": ["Next.js", "TypeScript", "Three.js", "Tailwind CSS", "Framer Motion"],
+    "features": "Interactive 3D residence · Day/Night lighting · ROI calculator",
+    "url": "https://aurelia-estates-fawn-nu.vercel.app/",
+    "color": "#232722",
+    "accent": "#d8c8a8",
+    "glyph": "AE"
   },
   {
     "id": "apex-flow",
