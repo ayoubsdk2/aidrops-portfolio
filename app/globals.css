@@ -547,13 +547,17 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 24px;
   margin: 75px 0 44px;
   border-bottom: 1px solid var(--line);
 }
 
 .filters {
   display: flex;
-  gap: 34px;
+  gap: clamp(20px, 2.4vw, 34px);
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 
 .filters button {
@@ -561,6 +565,8 @@ p {
   padding: 15px 0 19px;
   font-size: 14px;
   color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: color .25s;
 }
 
@@ -578,6 +584,7 @@ p {
 
 .project-count {
   color: var(--muted);
+  flex-shrink: 0;
 }
 
 .projects-grid {

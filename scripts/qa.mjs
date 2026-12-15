@@ -71,7 +71,13 @@ try {
 
       await page.locator("#work").scrollIntoViewIfNeeded();
 
-      for (const filter of ["AI", "SaaS", "Hospitality", "Platforms", "All"]) {
+      for (const filter of [
+        "Commerce & Hospitality",
+        "Services & Real Estate",
+        "SaaS & Platforms",
+        "AI Solutions",
+        "All",
+      ]) {
         await page
           .locator(".filters")
           .getByRole("button", { name: filter, exact: true })

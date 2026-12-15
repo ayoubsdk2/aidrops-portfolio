@@ -8,7 +8,13 @@ import { ArrowUpRight, Globe } from "lucide-react";
 import { Reveal } from "./Experience";
 import projects from "@/lib/projects.json";
 
-const filters = ["All", "AI", "SaaS", "Hospitality", "Platforms"];
+const filters = [
+  "All",
+  "Commerce & Hospitality",
+  "Services & Real Estate",
+  "SaaS & Platforms",
+  "AI Solutions",
+];
 
 type Project = (typeof projects)[number];
 
