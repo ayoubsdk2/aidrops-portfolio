@@ -39,17 +39,17 @@
     "glyph": "PH"
   },
   {
-    "id": "dentalcare",
-    "name": "DentalCare",
-    "category": "Healthcare",
+    "id": "apex-flow",
+    "name": "APEX FLOW",
+    "category": "Home Services & Lead Generation",
     "group": "Platforms",
-    "description": "A straightforward path from understanding a dental treatment to scheduling an appointment.",
-    "stack": ["Next.js"],
-    "features": "Treatment discovery · Appointment booking",
-    "url": "https://dentalcareoff.vercel.app/",
-    "color": "#20334a",
-    "accent": "#b2d8f9",
-    "glyph": "DC"
+    "description": "A high-converting plumbing, heating, and 24/7 emergency dispatch web experience featuring an interactive multi-step quote wizard, dynamic price estimation, and instant callback scheduling.",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "features": "Multi-step quote wizard · Instant estimates · 24/7 dispatch",
+    "url": "https://apex-flow-lemon.vercel.app/",
+    "color": "#1a2838",
+    "accent": "#9ec5f0",
+    "glyph": "AF"
   },
   {
     "id": "bookflow",
