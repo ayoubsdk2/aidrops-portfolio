@@ -52,17 +52,17 @@
     "glyph": "AF"
   },
   {
-    "id": "bookflow",
-    "name": "BookFlow",
-    "category": "Appointment Management SaaS",
+    "id": "nexus-pulse",
+    "name": "NEXUS PULSE",
+    "category": "AI Revenue & SaaS Platform",
     "group": "SaaS & Platforms",
-    "description": "One place to coordinate services, staff and schedules, with a customer-facing booking experience.",
-    "stack": ["React", "Supabase"],
-    "features": "Scheduling · Staff management · Dashboard",
-    "url": "https://bookflowoff.lovable.app/",
-    "color": "#302545",
-    "accent": "#c6a8ff",
-    "glyph": "BF"
+    "description": "An enterprise B2B SaaS analytics workspace featuring real-time KPI sparklines, interactive Recharts revenue forecasting, an AI growth simulator sandbox, and a filterable customer telemetry table.",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Recharts", "Framer Motion"],
+    "features": "Live KPI charts · AI growth simulator · Dark/Light mode",
+    "url": "https://nexus-pulse-three.vercel.app/",
+    "color": "#1b1f36",
+    "accent": "#98b3ff",
+    "glyph": "NP"
   },
   {
     "id": "leadscore",
