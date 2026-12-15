@@ -1,16 +1,16 @@
 [
   {
-    "id": "le-103",
-    "name": "Le 103",
-    "category": "Restaurant & Hospitality",
+    "id": "smash-and-co",
+    "name": "SMASH & CO. — Gourmet Smash Burger & Ordering Experience",
+    "category": "Restaurant & Online Ordering / Web App",
     "group": "Hospitality",
-    "description": "From exploring the menu to reserving a table, a digital experience designed around the rhythm of a restaurant.",
-    "stack": ["Next.js", "Tailwind CSS"],
-    "features": "Online ordering · Menu management · Reservations",
-    "url": "https://le-103-online-elegance.vercel.app/",
-    "color": "#38231b",
-    "accent": "#dbad77",
-    "glyph": "103"
+    "description": "A high-converting, responsive web application for a modern gourmet burger brand. Features an interactive category-filterable menu, custom item modifiers, a slide-out cart drawer with real-time pricing calculation, Pickup/Delivery toggle, and a seamless WhatsApp order summary checkout flow.",
+    "stack": ["Next.js 15", "TypeScript", "Tailwind CSS", "shadcn/ui", "Framer Motion"],
+    "features": "Interactive menu · Custom modifiers · Cart drawer · Pickup/Delivery · WhatsApp checkout",
+    "url": "https://smash-and-co-nu.vercel.app/",
+    "color": "#261c16",
+    "accent": "#e5a55d",
+    "glyph": "S&C"
   },
   {
     "id": "stayease",

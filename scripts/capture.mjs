@@ -3,9 +3,14 @@ import sharp from "sharp";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
-const projects = JSON.parse(
+const allProjects = JSON.parse(
   await readFile(new URL("../lib/projects.json", import.meta.url), "utf8")
 );
+
+const only = new Set(process.argv.slice(2));
+const projects = only.size
+  ? allProjects.filter((project) => only.has(project.id))
+  : allProjects;
 
 const output = new URL("../public/projects/", import.meta.url);
 await mkdir(output, { recursive: true });
