@@ -10,9 +10,10 @@ import projects from "@/lib/projects.json";
 
 const filters = [
   "All",
-  "Commerce & Hospitality",
+  "E-Commerce",
+  "Food & Hospitality",
   "Services & Real Estate",
-  "SaaS & Platforms",
+  "SaaS & AI",
 ];
 
 type Project = (typeof projects)[number];

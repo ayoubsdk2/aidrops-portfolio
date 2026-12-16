@@ -72,9 +72,10 @@ try {
       await page.locator("#work").scrollIntoViewIfNeeded();
 
       for (const filter of [
-        "Commerce & Hospitality",
+        "E-Commerce",
+        "Food & Hospitality",
         "Services & Real Estate",
-        "SaaS & Platforms",
+        "SaaS & AI",
         "All",
       ]) {
         await page
