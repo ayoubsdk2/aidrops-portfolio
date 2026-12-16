@@ -78,17 +78,17 @@
     "glyph": "BL"
   },
   {
-    "id": "leadflow",
-    "name": "LeadFlow AI",
-    "category": "Conversational AI",
-    "group": "AI Solutions",
-    "description": "An AI support agent that answers questions, qualifies prospects and hands conversations over to a human team.",
-    "stack": ["OpenAI API"],
-    "features": "AI chat · Qualification · CRM handoff",
-    "url": "https://leadflowbyai.lovable.app/",
-    "color": "#163731",
-    "accent": "#88e0c2",
-    "glyph": "LF"
+    "id": "ecom7",
+    "name": "ECOM7",
+    "category": "Modern E-Commerce Storefront",
+    "group": "Commerce & Hospitality",
+    "description": "A high-converting modern e-commerce platform featuring curated product showcases, interactive variant selection, fluid Framer Motion transitions, and a streamlined checkout drawer.",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "features": "Product catalog · Interactive cart · Conversion-focused UI",
+    "url": "https://ecom7-pi.vercel.app/",
+    "color": "#1f2329",
+    "accent": "#e0c8a8",
+    "glyph": "E7"
   },
   {
     "id": "simplecrm",

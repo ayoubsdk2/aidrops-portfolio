@@ -75,7 +75,6 @@ try {
         "Commerce & Hospitality",
         "Services & Real Estate",
         "SaaS & Platforms",
-        "AI Solutions",
         "All",
       ]) {
         await page

@@ -13,7 +13,6 @@ const filters = [
   "Commerce & Hospitality",
   "Services & Real Estate",
   "SaaS & Platforms",
-  "AI Solutions",
 ];
 
 type Project = (typeof projects)[number];
