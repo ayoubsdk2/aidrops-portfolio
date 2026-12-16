@@ -65,17 +65,17 @@
     "glyph": "NP"
   },
   {
-    "id": "leadscore",
-    "name": "LeadScore AI",
-    "category": "AI Lead Qualification",
-    "group": "AI Solutions",
-    "description": "An AI qualification engine that prioritizes inbound leads and makes the reasoning behind each score visible.",
-    "stack": ["Claude API"],
-    "features": "Lead scoring · Ranking · Explainable reasoning",
-    "url": "https://leadscoreaioff.lovable.app/",
-    "color": "#39291e",
-    "accent": "#ffb881",
-    "glyph": "LS"
+    "id": "drinkfood",
+    "name": "Blendy",
+    "category": "Food & Beverage Experience",
+    "group": "Commerce & Hospitality",
+    "description": "An interactive culinary and beverage web experience featuring dynamic menu browsing, fluid scroll animations, and an engaging modern storefront.",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "features": "Interactive menu · Fluid animations · Modern storefront",
+    "url": "https://drinkfood.vercel.app/",
+    "color": "#233622",
+    "accent": "#b6e08c",
+    "glyph": "BL"
   },
   {
     "id": "leadflow",
