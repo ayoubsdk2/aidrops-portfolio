@@ -52,17 +52,17 @@
     "glyph": "AF"
   },
   {
-    "id": "nexus-pulse",
-    "name": "NEXUS PULSE",
-    "category": "AI Revenue & SaaS Platform",
-    "group": "SaaS & AI",
-    "description": "An enterprise B2B SaaS analytics workspace featuring real-time KPI sparklines, interactive Recharts revenue forecasting, an AI growth simulator sandbox, and a filterable customer telemetry table.",
-    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Recharts", "Framer Motion"],
-    "features": "Live KPI charts · AI growth simulator · Dark/Light mode",
-    "url": "https://nexus-pulse-three.vercel.app/",
-    "color": "#1b1f36",
-    "accent": "#98b3ff",
-    "glyph": "NP"
+    "id": "nestora",
+    "name": "NESTORA",
+    "category": "Residential Rental Platform",
+    "group": "Services & Real Estate",
+    "description": "A modern European residential rental platform for discovering apartments, studios, and furnished rooms with destination search, move-in date filters, tenant selection, and curated city collections.",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "features": "City & property search · Move-in/out filters · Curated listings",
+    "url": "https://nestora-kappa-seven.vercel.app/",
+    "color": "#192b24",
+    "accent": "#b8d8c5",
+    "glyph": "NS"
   },
   {
     "id": "drinkfood",
